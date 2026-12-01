@@ -1,6 +1,9 @@
 # Workflow and QA checklist
 
-Use this checklist before handing off a deck or diagram set.
+Use the applicable checks when producing or handing off a deck or diagram set.
+For a focused revision, reuse the established storyboard, tokens, and sources;
+update only what the change affects. Complete final rendering checks, then
+repeat checks only for a new change, failure, or unresolved issue.
 
 ## Storyboard
 
