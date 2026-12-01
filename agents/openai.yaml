@@ -1,0 +1,12 @@
+interface:
+  display_name: Goodpatch Slide Design
+  short_description: Goodpatch風の図解とスライド設計・品質確認を支援
+  default_prompt: Use $goodpatch-slide-design to create an editable PPTX and supporting
+    diagrams with a clear, restrained visual system.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
